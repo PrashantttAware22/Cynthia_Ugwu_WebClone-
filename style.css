@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+*::selection {
+    background-color: navy;
+}
+body , html {
+    height: 100% ;
+    width: 100%;
+    overflow-x: hidden;
+    color: white;
+    font-family: "General Sans";
+    background-color: black;
+}
+
+.root {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 40px;
+    margin-bottom: 50px;
+}
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    text-transform: capitalize;
+}
+.nav h3 {
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.main {
+    margin-top: 20px;
+}
+.main h1 {
+    font-family: "General Sans Medium";
+    font-size: 8vw;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    opacity: .6;
+    margin-left: 3rem;
+    line-height: 1.1;
+    margin-bottom: 0px;
+}
+#Designer {
+    width: fit-content;
+}
+#Designer h1 {
+    margin-left: 11rem;
+}
+#Designer h1 + h5 {
+    text-transform: uppercase;
+    text-align: end;
+}
+
+.working {
+    margin-top: 90px;
+}
+.working h3 {
+    letter-spacing: 2px;
+    text-align: end;
+    font-size: 1rem;
+    padding-right: 40px;
+    text-transform: uppercase;
+}
+
+.endmain {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    text-transform: uppercase;
+}
+
+
+#circle {
+    display: flex;
+}
+.circles {
+    height: 30px;
+    width: 30px;
+    border-radius: 50px;
+    background-color: grey;
+    margin: 5px;
+}
+
+/* working divs */
+
+#work1 {
+    margin-top: 10em;
+    border-top: 0.2px solid rgba(255,255,255,0.6);
+}
+.work {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 40px;
+    margin-right: 10em;
+    margin-left: 2em;
+    border-bottom: 0.2px solid rgba(255,255,255,0.6);
+}
+.work img {
+    height: 140%;
+    display: none;
+    position: absolute;
+    z-index: 999;
+}
+.work h3 {
+    font-size: 7vw;
+    opacity: .6;
+    text-transform: uppercase;
+}
+.work h4 {
+    font-size: 1.4em;
+}
+
+.view_Work {
+    margin-top: 20px;
+    height: 35px;
+    width: 140px;
+    border-radius: 20px;
+    padding: 2px 10px;
+    text-align: center;
+    border: 1px solid white;
+    margin-left: 20px;
+}
+.view_Work a sup {
+    opacity: .6;
+}
+.view_Work a {
+    text-decoration: none;
+    color: white;
+}
+
+
+/* Companies or brand  */
+.SwipeBrand {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 180px;
+    height: 180px;
+    width: 100%;
+    border-top: 1px solid rgba(248, 248, 248, 0.6);
+    border-bottom: 1px solid rgba(255,255,255,0.6);
+}
+
+.company {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.company i {
+    font-size: 2vw;
+}
+.company h3 {
+    opacity: .8;
+    font-size: 1.6rem;
+    text-transform: uppercase;
+}
+
+
+/* about me content */
+.aboutMe {
+    display: flex;
+    height: 500px;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 10vw 10vw;
+    padding-left: 40vw;
+    margin-top: 150px;
+}
+.profilePhoto {
+    transform: translatey(-50px);
+    background-image: url(/Project1/images/Elle_fanning_profilephoto.avif);
+    background-position: center;
+    background-size: cover;
+    height: 20vw ;
+    width: 20vw;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.summary {
+    width: 20rem;
+    padding: 0.6rem;
+}
+.summary h4 {
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    opacity: .6;
+}
+.let_talk_btn {
+    margin-top: 10px;
+    height: 30px;
+    width: 100px;
+    border-radius: 16px;
+    text-align: center;
+    padding: 2px 2px;
+    border: 1px solid rgba(255,255,255,0.6);
+}
+.let_talk_btn a {
+    text-decoration: none;
+    color: white;
+}
+
+
+/* Footer part of the page  */
+
+.footer {
+    height: 80px;
+    margin-top: 150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.Time_Date {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.SocialMedia a {
+    padding-right: 30px;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+}
+.SocialMedia a:hover {
+    text-decoration: underline;
+}
